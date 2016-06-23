@@ -1,9 +1,8 @@
-Java 8
-Spring, Spring boot, Spring data
-Maven
-Liquibase
-
-MySQL
-
-
-Angular 2
+Java 8<br>
+Spring, Spring boot, Spring data<br>
+Maven<br>
+Liquibase<br>
+<br>
+MySQL<br>
+<br>
+Angular 2<br>
