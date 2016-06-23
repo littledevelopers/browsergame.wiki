@@ -1,27 +1,30 @@
 # Tables
-**===============================================**<br/>
-USERS<br/><br/>
-**Fields:**
-* ID<br/>
-* NICKNAME<br/>
-* PASSWORD<br/>
-* EMAIL<br/>
-* CREATION_DATE<br/>
+> **===============================================**<br/>
+> USERS<br/><br/>
+> **Fields:**
+> * ID<br/>
+> * NICKNAME<br/>
+> * PASSWORD<br/>
+> * EMAIL<br/>
+> * CREATION_DATE<br/>
 
-**===============================================**<br/>
-MAP<br/><br/>
-**Fields:**
-* COORD_X<br/>
-* COORD_Y<br/>
-* GEOGRAPHY<br/>
-* RESOURCE<br/>
-* BUILDING<br/>
-* UNIT<br/>
+> **===============================================**<br/>
+> MAP<br/><br/>
+> **Fields:**
+> * COORD_X<br/>
+> * COORD_Y<br/>
+> * GEOGRAPHY<br/>
+> * NATURAL_RESOURCE<br/>
+> * BUILDING<br/>
+> * UNIT<br/>
 
-**===============================================**<br/>
-BUILDINGS
-**Fields:**<br/>
-**===============================================**<br/>
-UNITS
-**Fields:**
-
+> **===============================================**<br/>
+> BUILDINGS<br/><br/>
+> **Fields:**<br/>
+> **===============================================**<br/>
+> UNITS<br/><br/>
+> **Fields:**<br/>
+> **===============================================**<br/>
+> NATURAL_RESOURCES<br/><br/>
+> **Fields:**<br/>
+> **===============================================**<br/>
