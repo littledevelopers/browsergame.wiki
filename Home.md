@@ -1,6 +1,5 @@
 # Welcome to Wiki Page of Browsergame
 
-## Need some more text here...
+## Short Description of the Project:
 
-> Test quote
-
+Browsergame is an upcoming online competitive strategy game. 
