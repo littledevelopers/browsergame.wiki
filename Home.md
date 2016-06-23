@@ -1,5 +1,6 @@
-# Welcome to Browsergames' Wiki Page
+# Welcome to Wiki Page of Browsergame
 
 ## Need some more text here...
 
-> Test quotes
+> Test quote
+
