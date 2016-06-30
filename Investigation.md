@@ -1,6 +1,5 @@
 > Find a visual Database editor for MySQL Database.<br>
 * http://creately.com/diagram-type/database-design
-* https://dbdesigner.net/
 
 > Find a free CI site for the builds and tests.<br>
 
