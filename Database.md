@@ -43,7 +43,7 @@
 > **===============================================**<br/>
 > **NATURAL_RESOURCES_ATTRIBUTES**<br/><br/>
 > **Fields:**
-> * RESOURCE_ID<br/>
+> * NATURAL_RESOURCE_ID<br/>
 > * CAPACITY<br/>
 > * YIELD_TIME<br/>
 > * RENEWAL_TIME<br/>
@@ -55,6 +55,7 @@
 > * NAME<br/>
 > * LEVEL<br/>
 > * IMAGE<br/>
+> * CAPACITY<br/>
 
 > **===============================================**<br/>
 > **BUILDING_REQUIREMENTS_FOR_BUILDING**<br/><br/>
@@ -71,6 +72,15 @@
 
 > **===============================================**<br/>
 > **UNITS**<br/><br/>
-> **Fields:**<br/>
+> **Fields:**
+> * ID<br/>
+> * NAME<br/>
+
+> **===============================================**<br/>
+> **CREATE_REQUIREMENTS_FOR_UNITS**<br/><br/>
+> **Fields:**
+> * UNIT_ID<br/>
+> * BUILDING_ID<br/>
+
 > **===============================================**<br/>
 
