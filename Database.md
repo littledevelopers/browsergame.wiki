@@ -26,8 +26,13 @@
 > * GEOGRAPHY<br/>
 > * NATURAL_RESOURCE<br/>
 > * BUILDING<br/>
-> * UNIT<br/>
+> * UNITS<br/>
 
+> **===============================================**<br/>
+> GEOGRAPHY<br/><br/>
+> **Fields:**
+> * ID<br/>
+> * TYPE<br/>
 > **===============================================**<br/>
 > BUILDINGS<br/><br/>
 > **Fields:**<br/>
