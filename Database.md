@@ -20,6 +20,7 @@
 > **===============================================**<br/>
 > MAP<br/><br/>
 > **Fields:**
+> * ID<br/>
 > * COORD_X<br/>
 > * COORD_Y<br/>
 > * GEOGRAPHY<br/>
