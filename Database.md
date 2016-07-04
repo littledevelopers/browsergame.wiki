@@ -8,8 +8,14 @@
 > * ID<br/>
 > * NICKNAME<br/>
 > * PASSWORD<br/>
-> * EMAIL<br/>
+> * EMAIL_ID<br/>
 > * CREATION_DATE<br/>
+
+> **===============================================**<br/>
+> EMAILS<br/><br/>
+> **Fields:**
+> * ID<br/>
+> * EMAIL_ADDRESS<br/>
 
 > **===============================================**<br/>
 > MAP<br/><br/>
