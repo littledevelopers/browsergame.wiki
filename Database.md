@@ -39,6 +39,11 @@
 > **Fields:**
 > * ID<br/>
 > * TYPE<br/>
+
+> **===============================================**<br/>
+> **NATURAL_RESOURCES_ATTRIBUTES**<br/><br/>
+> **Fields:**
+> * RESOURCE_ID<br/>
 > * CAPACITY<br/>
 > * YIELD_TIME<br/>
 > * RENEWAL_TIME<br/>
@@ -49,7 +54,7 @@
 > * ID<br/>
 > * NAME<br/>
 > * LEVEL<br/>
-> * GRAPHIC<br/>
+> * IMAGE<br/>
 
 > **===============================================**<br/>
 > **BUILDING_REQUIREMENTS_FOR_BUILDING**<br/><br/>
