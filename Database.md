@@ -45,7 +45,25 @@
 
 > **===============================================**<br/>
 > **BUILDINGS**<br/><br/>
-> **Fields:**<br/>
+> **Fields:**
+> * ID<br/>
+> * NAME<br/>
+> * LEVEL<br/>
+> * GRAPHIC<br/>
+
+> **===============================================**<br/>
+> **BUILDING_REQUIREMENTS_FOR_BUILDING**<br/><br/>
+> **Fields:**
+> * BUILDING_ID<br/>
+> * REQUIRED_BUILDING_ID<br/>
+
+> **===============================================**<br/>
+> **RESOURCE_REQUIREMENTS_FOR_BUILDING**<br/><br/>
+> **Fields:**
+> * BUILDING_ID<br/>
+> * NATURAL_RESOURCE<br/>
+> * QUANTITY<br/>
+
 > **===============================================**<br/>
 > **UNITS**<br/><br/>
 > **Fields:**<br/>
