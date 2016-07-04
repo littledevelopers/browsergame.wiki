@@ -26,7 +26,7 @@
 > * GEOGRAPHY<br/>
 > * NATURAL_RESOURCE<br/>
 > * BUILDING<br/>
-> * UNITS<br/>
+> * UNIT<br/>
 
 > **===============================================**<br/>
 > GEOGRAPHY<br/><br/>
@@ -35,12 +35,19 @@
 > * TYPE<br/>
 
 > **===============================================**<br/>
+> NATURAL_RESOURCES<br/><br/>
+> **Fields:**
+> * ID<br/>
+> * TYPE<br/>
+> * CAPACITY<br/>
+> * YIELD_TIME<br/>
+> * RENEWAL_TIME<br/>
+
+> **===============================================**<br/>
 > BUILDINGS<br/><br/>
 > **Fields:**<br/>
 > **===============================================**<br/>
 > UNITS<br/><br/>
 > **Fields:**<br/>
 > **===============================================**<br/>
-> NATURAL_RESOURCES<br/><br/>
-> **Fields:**<br/>
-> **===============================================**<br/>
+
